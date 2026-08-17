@@ -1,0 +1,21 @@
+Feature,Importance
+num__Monthly_Charges,0.2738581468810774
+num__Tenure_Months,0.16887793674172868
+num__Total_Charges,0.15415487389005264
+cat__Contract_Month-to-month,0.05255731412745852
+cat__Contract_Two year,0.028388812301229582
+cat__Internet_Service_Fiber optic,0.01940425650302533
+cat__Payment_Method_Electronic check,0.019267775946629418
+cat__Tech_Support_No,0.01813077295632318
+cat__Tech_Support_Yes,0.01750155739284692
+cat__Internet_Service_DSL,0.017133858743395246
+cat__Payment_Method_Credit card,0.016705169319488646
+cat__Gender_Female,0.01668952369034423
+cat__Paperless_Billing_Yes,0.01665082539057676
+cat__Partner_No,0.016584791867808424
+num__Senior_Citizen,0.016524023303644386
+cat__Partner_Yes,0.016398020144779
+cat__Paperless_Billing_No,0.016340035298537323
+cat__Gender_Male,0.01608823434087443
+cat__Dependents_No,0.015272186595113582
+cat__Tech_Support_No internet,0.015159666105334636
